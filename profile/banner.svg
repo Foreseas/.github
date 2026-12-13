@@ -9,31 +9,77 @@
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.8"/>
       <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b4a63"/>
+      <stop offset="1" stop-color="#16324a"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.38" cy="0.34" r="0.7">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#7dd3fc" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0b2a45" stop-opacity="0.25"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0b94a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f0b94a"/>
+      <stop offset="1" stop-color="#f0b94a" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
   <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
-  <g fill="none" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round">
-    <path d="M120 232 C 260 200, 380 264, 520 232 S 780 200, 920 232 S 1040 252, 1080 236"/>
-    <path d="M180 252 C 320 222, 420 282, 560 252 S 800 222, 940 252" stroke-opacity="0.55"/>
-    <path d="M240 270 C 360 246, 460 292, 600 270 S 820 246, 960 270" stroke-opacity="0.3"/>
+
+  <!-- sea horizon -->
+  <line x1="60" y1="224" x2="1140" y2="224" stroke="#7dd3fc" stroke-opacity="0.22" stroke-width="1"/>
+  <g fill="none" stroke="url(#wave)" stroke-linecap="round">
+    <path d="M120 240 C 260 226, 380 254, 520 240 S 780 226, 920 240 S 1040 250, 1080 242" stroke-width="2.2"/>
+    <path d="M200 260 C 320 248, 420 272, 560 260 S 800 248, 940 260" stroke-width="2" stroke-opacity="0.5"/>
+    <path d="M300 278 C 400 270, 480 286, 600 278 S 780 270, 900 278" stroke-width="1.8" stroke-opacity="0.28"/>
   </g>
-  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.5">
-    <circle cx="1010" cy="90" r="46"/>
-    <circle cx="1010" cy="90" r="30"/>
-    <path d="M1010 30 V150 M950 90 H1070" stroke-opacity="0.25"/>
+
+  <!-- carved stone block -->
+  <g transform="translate(118 62)">
+    <path d="M8 0 H112 L122 10 V146 L112 156 H8 L0 146 V10 Z" fill="url(#stone)" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M112 0 V146 L122 156 V10 Z" fill="#0a2236" fill-opacity="0.7"/>
+    <path d="M0 146 H112 L122 156 H8 Z" fill="#081c2d" fill-opacity="0.6"/>
+    <g fill="none" stroke="#a5d8f3" stroke-opacity="0.62" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 22 V44 M14 33 H30"/>
+      <path d="M48 20 L60 32 L48 44 L36 32 Z"/>
+      <path d="M78 22 Q92 22 92 33 Q92 44 78 44"/>
+      <path d="M20 62 Q32 54 44 62 T68 62"/>
+      <path d="M84 56 V72 M84 64 L94 58 M84 64 L94 70"/>
+      <path d="M18 92 H40 M29 84 V104"/>
+      <path d="M56 86 L70 86 L70 104 L56 104 Z M56 95 H70"/>
+      <path d="M86 88 A9 9 0 1 1 85.9 88 M86 97 V106"/>
+      <path d="M20 122 L32 134 M32 122 L20 134"/>
+      <path d="M48 128 H72 M60 120 V136"/>
+      <path d="M86 120 Q98 128 86 136"/>
+    </g>
   </g>
-  <g fill="#5eead4" fill-opacity="0.8">
-    <circle cx="190" cy="78" r="2.5"/>
-    <circle cx="232" cy="58" r="1.8"/>
-    <circle cx="150" cy="112" r="1.6"/>
+
+  <!-- compass in a glass orb -->
+  <g transform="translate(1012 138)">
+    <path d="M-84 58 Q0 92 84 58" fill="none" stroke="#7dd3fc" stroke-opacity="0.3" stroke-width="7" stroke-linecap="round"/>
+    <circle r="66" fill="url(#orb)" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2"/>
+    <circle r="58" fill="none" stroke="#7dd3fc" stroke-opacity="0.18" stroke-width="1"/>
+    <g stroke="#a5d8f3" stroke-opacity="0.45" stroke-width="1.5">
+      <path d="M0 -54 V-46 M0 54 V46 M-54 0 H-46 M54 0 H46"/>
+    </g>
+    <g transform="rotate(-28)">
+      <path d="M0 -46 L8 0 L0 46 L-8 0 Z" fill="#1e4a68" stroke="#a5d8f3" stroke-opacity="0.5" stroke-width="1"/>
+      <path d="M0 -46 L8 0 L-8 0 Z" fill="#f0b94a"/>
+    </g>
+    <circle r="4" fill="#f0b94a"/>
+    <path d="M-34 -40 A52 52 0 0 1 6 -52" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <text x="600" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="6" fill="#f0f9ff">Foreseas</text>
-  <text x="600" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" letter-spacing="2" fill="#a5d8f3">Open-source tools for AI agents</text>
+
+  <!-- wordmark -->
+  <text x="600" y="146" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, 'Liberation Serif', serif" font-size="92" font-weight="700" letter-spacing="4" fill="#f0f9ff">Foreseas</text>
+  <rect x="470" y="162" width="260" height="2" fill="url(#rule)"/>
+  <text x="600" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="400" letter-spacing="2" fill="#a5d8f3">Open-source tools for AI agents</text>
 </svg>
