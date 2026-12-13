@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Foreseas</title>
+  <desc id="d">Foreseas: open-source tools for AI agents</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a2b"/>
+      <stop offset="0.55" stop-color="#0b2a45"/>
+      <stop offset="1" stop-color="#0e4a63"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M120 232 C 260 200, 380 264, 520 232 S 780 200, 920 232 S 1040 252, 1080 236"/>
+    <path d="M180 252 C 320 222, 420 282, 560 252 S 800 222, 940 252" stroke-opacity="0.55"/>
+    <path d="M240 270 C 360 246, 460 292, 600 270 S 820 246, 960 270" stroke-opacity="0.3"/>
+  </g>
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.5">
+    <circle cx="1010" cy="90" r="46"/>
+    <circle cx="1010" cy="90" r="30"/>
+    <path d="M1010 30 V150 M950 90 H1070" stroke-opacity="0.25"/>
+  </g>
+  <g fill="#5eead4" fill-opacity="0.8">
+    <circle cx="190" cy="78" r="2.5"/>
+    <circle cx="232" cy="58" r="1.8"/>
+    <circle cx="150" cy="112" r="1.6"/>
+  </g>
+  <text x="600" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="6" fill="#f0f9ff">Foreseas</text>
+  <text x="600" y="196" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" letter-spacing="2" fill="#a5d8f3">Open-source tools for AI agents</text>
+</svg>
