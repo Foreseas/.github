@@ -40,3 +40,5 @@ cargo install --git https://github.com/Foreseas/Nikyu --locked
 ---
 
 <p align="center"><sub>Local-first · No telemetry · MIT licensed</sub></p>
+
+<p align="center"><sub>Banner: fan art · One Piece © Eiichiro Oda / Shueisha</sub></p>
